@@ -17,3 +17,10 @@ func GetAgendas(w http.ResponseWriter, r *http.Request) {
 	}
 	_ = json.NewEncoder(w).Encode(data)
 }
+// GetAgendas godoc
+// @Summary Lister les agendas
+// @Description Récupère tous les agendas configurés
+// @Tags agendas
+// @Produce json
+// @Success 200 {array} models.Agenda
+// @Router /agendas [get]
